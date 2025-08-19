@@ -1,0 +1,118 @@
+:root{
+      --brand:#542a4a;          /* deep plum */
+      --brand-2:#7b3f6a;        /* accent plum */
+      --pink-100:#f8d5ea;       /* soft pink background */
+      --pink-200:#f2a9d2;       /* hero banner pink */
+      --sky-100:#a9d7e7;        /* light blue cards */
+      --text:#2a2a2a;
+    }
+
+    body{ color:var(--text); }
+    .navbar{ background:var(--brand); }
+    .navbar .nav-link,
+    .navbar .navbar-brand{ color:#fff !important; }
+    .navbar .nav-link.active{ font-weight:600; }
+
+    .search-pill{
+      background:#fff1;
+      border:1px solid #ffffff40;
+      color:#fff;
+    }
+    .search-pill::placeholder{ color:#eee; }
+
+    .hero{
+      background:linear-gradient(90deg,var(--pink-200),#e37ab8);
+      color:#fff;
+    }
+    .hero .btn-brand{
+      background:var(--brand);
+      border:0;
+    }
+    .section-title{
+      text-align:center;
+      font-weight:700;
+      letter-spacing:.05em;
+      margin-bottom:1.25rem;
+    }
+
+    /* CATEGORY GRID ON HOME */
+    .service-tile{
+      background:#c6e8f3;
+      border:0;
+      transition:.2s transform,.2s box-shadow;
+    }
+    .service-tile:hover{
+      transform:translateY(-4px);
+      box-shadow:0 .5rem 1rem rgba(0,0,0,.15);
+    }
+    .service-tile .btn{
+      background:var(--brand);
+      border:0;
+    }
+
+    /* “Why choose us” band */
+    .why-band{
+      background:#ef7fbd22;
+      border:0;
+    }
+    .why-card{
+      background:#f05fb5;
+      color:#fff;
+      border-radius:.75rem;
+    }
+
+    /* Package cards */
+    .pkg{
+      background:#b9e3f1;
+      border:0;
+    }
+    .pkg .btn{ background:#34495e; color:#fff; border:0; }
+    .pkg hr{ opacity:.3; }
+
+    /* SERVICES page card look */
+    .svc-card{
+      border:0;
+      box-shadow:0 .5rem 1rem rgba(0,0,0,.15);
+    }
+    .svc-card .btn{
+      background:var(--brand);
+      border:0;
+    }
+
+    /* Portfolio grid images */
+    .portfolio img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+      border-radius:.25rem;
+    }
+
+    /* About panel */
+    .about-panel{
+      border:.25rem solid #ddd;
+      border-radius:.5rem;
+      overflow:hidden;
+    }
+
+    /* Contact info block */
+    .contact-box{
+      background:#f3a2d6;
+      border-radius:.5rem;
+    }
+    .contact-box .bi{
+      font-size:1rem;
+      width:1.5rem;
+    }
+
+    /* Footer */
+    .site-footer{
+      background:var(--brand);
+      color:#e9dced;
+    }
+    .site-footer a{ color:#e9dced; text-decoration:none; }
+    .site-footer a:hover{ text-decoration:underline; }
+
+    /* Small helpers */
+    .shadow-soft{ box-shadow:0 .25rem .75rem rgba(0,0,0,.08); }
+    .rounded-2xl{ border-radius:1rem; }
